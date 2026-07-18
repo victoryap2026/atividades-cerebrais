@@ -1,0 +1,6 @@
+{
+  "name": "Atividades Cerebrais",
+  "description": "Uma cópia exata e ultra-polida da página de Atividades Cerebrais para crianças com TDAH, autismo e dificuldades de aprendizagem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
